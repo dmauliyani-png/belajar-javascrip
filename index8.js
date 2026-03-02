@@ -28,4 +28,4 @@ console.log('Ongkir = ', ongkir);
 console.log('Pajak = ', pajak);
 console.log('TOTAL = ',total);
 }
-DinaFood (95000, 'FAZZFOOD50', 10, false);
+DinaFood (95000, 'DITRAKTIR60', 10, false);
